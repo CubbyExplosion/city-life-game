@@ -251,14 +251,14 @@
     <script src="src/reallife.js?v=1"></script>
     <script src="src/main.js?v=3"></script>
 <script>
-/* Special deal with Mind Lab's Rocket Company: counts one play after 60 seconds in the game (only if the deal is switched on there). */
+/* Special deal with Mind Lab's Rocket Company: counts one play after 30 minutes in the game (only if the deal is switched on there). */
 (function () {
   try {
     var me = localStorage.getItem('mindlab-profile'); if (!me) return;
     var key = 'sip-citylife-deal:' + me, secs = 0;
     var t = setInterval(function () {
       if (document.hidden) return; secs++;
-      if (secs >= 60) {
+      if (secs >= 1800) {
         clearInterval(t);
         try { var d = JSON.parse(localStorage.getItem(key) || 'null'); if (d && d.on && d.count < 100) { d.count++; d.last = Date.now(); localStorage.setItem(key, JSON.stringify(d)); } } catch (e) {}
       }
