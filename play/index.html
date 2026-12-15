@@ -31,6 +31,8 @@
     <link rel="icon" href="icon-192.png">
     <link rel="apple-touch-icon" href="icon-512.png">
     <meta name="theme-color" content="#16213e">
+<style id="touch-friendly">/* bigger targets for fingers on phones and tablets */
+@media (pointer:coarse){button,select,summary,input[type=text],input[type=number],input[type=search],input[type=password],input[type=range]{min-height:40px}button,select,summary{touch-action:manipulation}input[type=checkbox],input[type=radio]{width:22px;height:22px}}</style>
 </head>
 <body>
 
@@ -250,6 +252,7 @@
     <script src="src/visits.js?v=1"></script>
     <script src="src/reallife.js?v=1"></script>
     <script src="src/main.js?v=3"></script>
+    <script src="src/touch.js?v=1"></script>
 <script>
 /* Special deal with Mind Lab's Rocket Company: counts one play after 30 minutes in the game (only if the deal is switched on there). */
 (function () {
